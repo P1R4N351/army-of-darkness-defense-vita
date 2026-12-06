@@ -151,3 +151,12 @@ See `BUILDING.md`. It needs the **softfp** VitaSDK (`nightly-softfp`).
   artwork" in `THIRD_PARTY_NOTICES.md`. It is **not** covered by the MIT License or any other license here.
 - The game itself (its code, art, audio and text) is not part of this release and is not licensed by it.
   FMOD Ex is © Firelight Technologies and is part of the game's own files.
+
+## Support
+
+If this project is useful to you, tips are appreciated:
+
+- **Bitcoin (BTC, Native SegWit):** `bc1q4a3lqcg87rvw7vxulausdqhhuwkwwa6w6v4mxx`
+- **Ethereum & EVM (ETH / USDC / USDT):** `0x9148A3340B89ACB3EB3d17CCCDf2758A746E0991`
+- **Solana (SOL / USDC-SOL):** `EcfjgTCw24U3YLVdt631bZy2E9KjxzZzEE5ua3HiYajA`
+- **Litecoin (LTC, Native SegWit):** `ltc1q4h33r6favcstm4y3ckz6us066qk5vvuc0vd36z`
